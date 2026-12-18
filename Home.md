@@ -5,3 +5,4 @@ ReFix gets multiplayer working in PC games that normally need Steam or Epic onli
 ## Pages
 
 - [Mod SDK](Mod-SDK): write, sign and publish ReFix mods, with the CS:GO 1.37 mod as the worked example.
+- [Refixer](Refixer): all-in-one AI collaboration skill, quality gates, testing tiers, preflight checker, and PR/mod delivery rules.
